@@ -5,19 +5,15 @@
 <br>
 
 🟢 My Skills
-Main Stack
+### Main Stack
 
-!JavaScript !HTML !CSS !Git !VueJS
-
-<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" min-width="300px" max-width="350px" width="350px" align="right" alt="Computer illustration">
-
-Databases
-
-!MySQL
-
-Workstation Tools
-
-!Visual Studio Code
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=00FF7F">
+  <img src="https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=00FF7F">
+  <img src="https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css3&logoColor=00FF7F">
+  <img src="https://img.shields.io/badge/GIT-161B22?style=for-the-badge&logo=git&logoColor=00FF7F">
+  <img src="https://img.shields.io/badge/VueJS-161B22?style=for-the-badge&logo=vuedotjs&logoColor=00FF7F">
+</p>
 
 <br clear="both">
 
